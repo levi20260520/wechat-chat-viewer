@@ -1,0 +1,36 @@
+appId: com.wechat.chat-viewer
+productName: WeChat Chat Viewer
+copyright: Copyright © 2026
+
+directories:
+  output: release
+  buildResources: resources
+
+files:
+  - dist-electron/**/*
+  - dist/**/*
+  - package.json
+  - node_modules/**/*
+
+npmRebuild: false
+
+asarUnpack:
+  - node_modules/better-sqlite3-multiple-ciphers/**
+  - node_modules/@bokuweb/zstd-wasm/**
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: resources/icon.png
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: WeChat Chat Viewer
+
+extraMetadata:
+  main: dist-electron/main/index.js

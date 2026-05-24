@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.wechat-viewer.app",
+  "productName": "WeChat Chat Viewer",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist-electron/**/*",
+    "dist/**/*"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "resources/icon.png",
+    "requestedExecutionLevel": "requireAdministrator"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "WeChat Chat Viewer"
+  },
+  "asarUnpack": [
+    "node_modules/better-sqlite3-multiple-ciphers/**",
+    "node_modules/lz4/**",
+    "node_modules/@mongodb-js/zstd/**"
+  ],
+  "npmRebuild": false,
+  "publish": null
+}

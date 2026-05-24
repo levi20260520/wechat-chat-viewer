@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"d:/AI学习/myToke\" && rm -v scripts/brute-key.mjs scripts/decrypt-blob.mjs scripts/deep-diag-key.mjs scripts/diag-key.mjs scripts/final-key.mjs scripts/find-key.mjs scripts/match-key.mjs scripts/precise-key.mjs scripts/quick-key.mjs scripts/test-decrypt.mjs scripts/test-dump-main.mjs scripts/test-exports.mjs scripts/test-find-sqlite3-key.mjs scripts/test-flue-exports.mjs scripts/test-hardlink-key.mjs scripts/test-key-extract.mjs scripts/test-minidump.mjs scripts/test-modules.mjs scripts/test-parse-dump.mjs scripts/test-scan-dump.mjs scripts/test-wal.mjs scripts/try-v4-key.mjs)",
+      "Bash(npx electron-vite *)"
+    ],
+    "additionalDirectories": [
+      "d:\\AI学习\\myToke\\scripts"
+    ]
+  }
+}
